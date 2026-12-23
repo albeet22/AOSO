@@ -1,0 +1,29 @@
+{
+ "name": "AOSO — The world of the saga",
+ "short_name": "AOSO",
+ "description": "Explore the world of AOSO: the Korz, its sectors and entities, the youngest prince, the heart of nihilism.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#05070e",
+ "theme_color": "#05070e",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
